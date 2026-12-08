@@ -1,6 +1,6 @@
 # upjv-python-datascience
 Travaux dirigés Python &amp; Data Science-UPJV Amiens
-**Étudiant·e :** Issa Sissoko
+**Étudiant salarié·e :** Issa Sissoko
 **Formation :** L3 Monnaie banque finance
 **Année :** 2026-2027
 
