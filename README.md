@@ -19,6 +19,8 @@ Python & Data Science réalisés sur Google Colab.
 | [TD4](td04_enonce.ipynb) | Les fonctions et Numpy | :white_check_mark: |
 | [TD5](td05_enonce.ipynb) | Maptolib, dictionnaires et Pandas | :white_check_mark: |
 | [TD6](td06_enonce.ipynb) | Logique, flux de contrôle et boucles | :white_check_mark: |
+| [TD7](td07_enonce.ipynb) | Etude de cas. PYTHON DATA SCIENCE| :white_check_mark: |
+
 
 
 
